@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+app/data/*.db
+app/data/*.db-shm
+app/data/*.db-wal
+*.log
+.env
+
